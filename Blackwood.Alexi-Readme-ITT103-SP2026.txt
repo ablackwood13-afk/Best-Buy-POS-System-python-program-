@@ -1,0 +1,58 @@
+Author: Alexi Blackwood
+Date Created: April 2, 2026
+Course: ITT103
+GitHub Public URL to Code: [PASTE YOUR LINK]
+
+---
+
+PROGRAM DESCRIPTION:
+This program is a Point of Sale (POS) system developed using Python and Tkinter. It allows users to manage products, add and remove items from a cart, calculate totals including tax and discounts, process payments, and generate receipts through a graphical interface.
+
+---
+
+HOW TO RUN THE PROGRAM:
+
+1. Install Python on your computer.
+2. Open the .py file using IDLE or any Python IDE.
+3. Run the program.
+4. Use the graphical interface to select products, enter quantity, and checkout.
+
+---
+
+FEATURES:
+
+* Graphical User Interface (GUI) using Tkinter
+* Product catalog with prices and stock
+* Add/remove items from cart
+* Automatic subtotal calculation
+* 10% tax applied
+* 5% discount for totals over $5000
+* Payment validation and change calculation
+* Receipt generation
+* Low stock alerts
+
+---
+
+ASSUMPTIONS:
+
+* Prices are in Jamaican Dollars
+* User inputs valid data when prompted
+* One transaction at a time
+
+---
+
+LIMITATIONS:
+
+* Data is not stored permanently
+* No database integration
+* Basic error handling
+
+---
+
+MODIFICATIONS:
+
+* Implemented GUI using Tkinter
+* Added discount system
+* Added low stock alerts
+* Improved input validation
+* Organized code using functions
